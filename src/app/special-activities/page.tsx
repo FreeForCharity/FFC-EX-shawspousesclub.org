@@ -40,10 +40,10 @@ export default function SpecialActivitiesPage() {
           </div>
           <figure className="mx-auto mt-8 max-w-[526px]">
             <Image
-              src={assetPath('/Images/sub-club-flyer-sharpened.webp')}
-              alt="Shaw Spouses’ Sub Clubs flyer featuring Book Club, Wine Night, Cookbook Club, Pickleball Club, Craft Club, and Lunch Bunch."
-              width={1101}
-              height={1428}
+              src={assetPath('/Images/sub-clubs.webp')}
+              alt="Shaw Spouses’ Sub Clubs flyer featuring Book Club, Wine Night, Cookbook Club, Pickleball Club, Spouses with Kids, Craft Club, and Lunch Bunch."
+              width={1545}
+              height={1999}
               className="h-auto w-full rounded-xl"
             />
           </figure>
