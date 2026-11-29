@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import type { ReactNode } from 'react'
 import Image from 'next/image'
 import galleries from '@/data/social-galleries.json'
 import { assetPath } from '@/lib/assetPath'
@@ -116,11 +117,13 @@ export default function SocialPhotoReels({
   title = 'A look back at our socials',
   intro = 'Browse memories from past club years. Choose a year, explore the photos, or press play to enjoy the reel.',
   headingId = 'past-socials-heading',
+  children,
 }: {
   collections?: Gallery[]
   title?: string
   intro?: string
   headingId?: string
+  children?: ReactNode
 }) {
   const [year, setYear] = useState(collections[0].year)
   const gallery = collections.find((item) => item.year === year)!
@@ -133,6 +136,7 @@ export default function SocialPhotoReels({
         {title}
       </h2>
       <p className="mb-6 leading-7 text-[#26394D]">{intro}</p>
+      {children}
       <div aria-label="Choose a photo collection" className="mb-6 flex flex-wrap gap-2">
         {collections.map((item) => (
           <button
