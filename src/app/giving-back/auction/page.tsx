@@ -253,7 +253,7 @@ export default function AuctionPage() {
               id="auction-sponsors-heading"
               className="mb-3 text-center text-3xl font-semibold text-[#234F93]"
             >
-              Thank you to our 2026 auction sponsors &amp; donors
+              Thank You to Our 2026 Auction Sponsors
             </h2>
             <p className="mb-6 text-center leading-7 text-[#26394D]">
               We are grateful to the businesses and individuals whose generosity supports our
