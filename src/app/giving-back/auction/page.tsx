@@ -6,6 +6,7 @@ import { assetPath } from '@/lib/assetPath'
 import PhotoReels from '@/components/site-pages/SocialPhotoReels'
 import auctionGalleries from '@/data/auction-galleries.json'
 import auctionSponsors from '@/data/auction-sponsors.json'
+import auctionDonors from '@/data/auction-donors.json'
 import AuctionSponsorshipForm from '@/components/site-pages/AuctionSponsorshipForm'
 
 const ticketUrl = 'https://www.zeffy.com/en-US/ticketing/shaw-spouses-club-charity-auction'
@@ -212,6 +213,39 @@ export default function AuctionPage() {
             </section>
           </div>
           <section
+            id="auction-donors"
+            aria-labelledby="auction-donors-heading"
+            className="mt-12 rounded-2xl border border-[#D9E5FA] bg-[#F4F7FF] p-6 sm:p-8"
+          >
+            <h2
+              id="auction-donors-heading"
+              className="mb-3 text-center text-3xl font-semibold text-[#234F93]"
+            >
+              Thank You to Our Auction Donors
+            </h2>
+            <p className="mx-auto mb-6 max-w-2xl text-center leading-7 text-[#26394D]">
+              Your generosity helps make our Charity Auction possible and supports scholarships and
+              charitable giving in our community. Thank you for being part of the impact.
+            </p>
+            <p className="mb-4 text-center text-sm text-[#26394D]">
+              Select a donor to visit their website or social page. Links open in a new tab.
+            </p>
+            <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {auctionDonors.map((donor) => (
+                <li key={donor.url} className="flex">
+                  <a
+                    href={donor.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex min-h-14 w-full items-center justify-center rounded-xl border border-[#D9E5FA] bg-white px-4 py-4 text-center font-semibold text-[#234F93] underline decoration-[#B8C9E5] underline-offset-4 transition-colors hover:border-[#4F83E5] hover:bg-[#EAF0FF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#234F93]"
+                  >
+                    {donor.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+          <section
             aria-labelledby="auction-sponsors-heading"
             className="mt-12 border-t border-[#D9E5FA] pt-8"
           >
@@ -219,7 +253,7 @@ export default function AuctionPage() {
               id="auction-sponsors-heading"
               className="mb-3 text-center text-3xl font-semibold text-[#234F93]"
             >
-              Thank you to our 2026 auction sponsors &amp; donors
+              Thank You to Our 2026 Auction Sponsors
             </h2>
             <p className="mb-6 text-center leading-7 text-[#26394D]">
               We are grateful to the businesses and individuals whose generosity supports our

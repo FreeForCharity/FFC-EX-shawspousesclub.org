@@ -58,27 +58,7 @@ export default function SocialsPage() {
           />
         </a>
       </section>
-      <SocialPhotoReels>
-        <section aria-labelledby="movie-night-heading" className="mb-8">
-          <h3 id="movie-night-heading" className="mb-4 text-2xl font-semibold text-[#234F93]">
-            Movie Night on the Lawn
-          </h3>
-          <p className="mb-4 text-[#26394D]">November 12, 2026</p>
-          <a
-            href={assetPath('/Images/movie-on-the-lawn.webp')}
-            aria-label="Open the full-size Movie Night on the Lawn flyer"
-          >
-            <Image
-              src={assetPath('/Images/movie-on-the-lawn.webp')}
-              alt="Shaw Spouses’ Club Movie Night on the Lawn flyer. November 12, 6 PM, free entry at The Cabin at Alice Drive Baptist Church, 1305 Loring Mill Road."
-              width={1545}
-              height={2000}
-              sizes="(max-width: 896px) 90vw, 800px"
-              className="h-auto w-full max-w-sm rounded-xl"
-            />
-          </a>
-        </section>
-      </SocialPhotoReels>
+      <SocialPhotoReels />
     </ClubProgramPage>
   )
 }
