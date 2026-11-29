@@ -7,10 +7,12 @@ export default function ClubProgramPage({
   title,
   children,
   showPoints = true,
+  wide = false,
 }: {
   title: string
   children?: ReactNode
   showPoints?: boolean
+  wide?: boolean
 }) {
   const program = programs.find((item) => item.title === title)
   if (!program) return null
@@ -25,7 +27,9 @@ export default function ClubProgramPage({
 
   return (
     <section className="bg-[#F4F7FF] px-5 py-12 sm:py-16">
-      <article className="mx-auto max-w-4xl rounded-2xl bg-white p-6 shadow-sm sm:p-10">
+      <article
+        className={`mx-auto rounded-2xl bg-white p-6 shadow-sm sm:p-10 ${wide ? 'max-w-7xl' : 'max-w-4xl'}`}
+      >
         <Link href="/" className="mb-5 inline-block font-semibold text-[#234F93] underline">
           Home
         </Link>

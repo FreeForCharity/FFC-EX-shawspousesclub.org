@@ -13,41 +13,46 @@ export const metadata = pageMetadata({
 
 export default function SpecialActivitiesPage() {
   return (
-    <ClubProgramPage title="Special Activity Groups" showPoints={false}>
-      <section
-        aria-labelledby="sub-clubs-heading"
-        className="relative mt-8 overflow-hidden rounded-[28px] border border-[#D9E5FA] bg-[#F4F7FF] p-5 sm:p-8"
-      >
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-12 -top-12 h-44 w-44 rounded-full border-[24px] border-[#E2EBFD]"
-        />
-        <div className="relative mb-8 text-center">
-          <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-[#376BCD]">
-            Little clubs · Big connections
-          </p>
-          <h2 id="sub-clubs-heading" className="text-4xl font-semibold text-[#234F93] sm:text-5xl">
-            Find your people
-          </h2>
-          <p className="mx-auto mt-3 max-w-md leading-7 text-[#26394D]">
-            A shared interest is just the beginning. There’s a little something for everyone in our
-            activity sub-clubs.
-          </p>
-        </div>
-        <figure className="mx-auto mt-8 max-w-[526px]">
-          <Image
-            src={assetPath('/Images/sub-club-flyer-sharpened.webp')}
-            alt="Shaw Spouses’ Sub Clubs flyer featuring Book Club, Wine Night, Cookbook Club, Pickleball Club, Craft Club, and Lunch Bunch."
-            width={1101}
-            height={1428}
-            className="h-auto w-full rounded-xl"
+    <ClubProgramPage title="Special Activity Groups" showPoints={false} wide>
+      <div className="mt-8 grid items-start gap-6 xl:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] [&>section]:mt-0">
+        <section
+          aria-labelledby="sub-clubs-heading"
+          className="relative mt-8 overflow-hidden rounded-[28px] border border-[#D9E5FA] bg-[#F4F7FF] p-5 sm:p-8"
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-12 -top-12 h-44 w-44 rounded-full border-[24px] border-[#E2EBFD]"
           />
-        </figure>
-        <p className="relative mt-7 text-center text-sm font-semibold text-[#234F93]">
-          Shared hobbies. New friendships. Your SSC community.
-        </p>
-      </section>
-      <ActivitiesCalendar />
+          <div className="relative mb-8 text-center">
+            <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-[#376BCD]">
+              Little clubs · Big connections
+            </p>
+            <h2
+              id="sub-clubs-heading"
+              className="text-4xl font-semibold text-[#234F93] sm:text-5xl"
+            >
+              Find your people
+            </h2>
+            <p className="mx-auto mt-3 max-w-md leading-7 text-[#26394D]">
+              A shared interest is just the beginning. There’s a little something for everyone in
+              our activity sub-clubs.
+            </p>
+          </div>
+          <figure className="mx-auto mt-8 max-w-[526px]">
+            <Image
+              src={assetPath('/Images/sub-club-flyer-sharpened.webp')}
+              alt="Shaw Spouses’ Sub Clubs flyer featuring Book Club, Wine Night, Cookbook Club, Pickleball Club, Craft Club, and Lunch Bunch."
+              width={1101}
+              height={1428}
+              className="h-auto w-full rounded-xl"
+            />
+          </figure>
+          <p className="relative mt-7 text-center text-sm font-semibold text-[#234F93]">
+            Shared hobbies. New friendships. Your SSC community.
+          </p>
+        </section>
+        <ActivitiesCalendar />
+      </div>
       <InquiryForm clubs />
     </ClubProgramPage>
   )
