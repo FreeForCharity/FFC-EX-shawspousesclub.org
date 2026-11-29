@@ -3,6 +3,7 @@ import { assetPath } from '@/lib/assetPath'
 import { pageMetadata } from '@/lib/page-metadata'
 import ClubProgramPage from '@/components/site-pages/ClubProgramPage'
 import InquiryForm from '@/components/site-pages/AuctionSponsorshipForm'
+import ActivitiesCalendar from '@/components/site-pages/ActivitiesCalendar'
 
 export const metadata = pageMetadata({
   title: 'Special Activities',
@@ -46,6 +47,7 @@ export default function SpecialActivitiesPage() {
           Shared hobbies. New friendships. Your SSC community.
         </p>
       </section>
+      <ActivitiesCalendar />
       <InquiryForm clubs />
     </ClubProgramPage>
   )
