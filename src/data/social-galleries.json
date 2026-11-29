@@ -349,6 +349,12 @@
         "caption": "Paint & Sip",
         "width": 600,
         "height": 800
+      },
+      {
+        "src": "/Images/movie-on-the-lawn.webp",
+        "caption": "Movie Night on the Lawn · November 12, 2026",
+        "width": 1545,
+        "height": 2000
       }
     ]
   },
