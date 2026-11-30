@@ -1,6 +1,6 @@
 /** Active club mailboxes supplied by the Shaw Spouses’ Club. */
 export const clubContacts = {
-  auction: { label: 'Auction Chair', email: 'auction@shawspousesclub.org' },
+  auction: { label: 'Auction Chair', email: 'shawscauction@gmail.com' },
   cookiedrive: { label: 'Cookie Drive Chair', email: 'cookiedrive@shawspousesclub.org' },
   hospitality: { label: 'Hospitality', email: 'hospitality@shawspousesclub.org' },
   memberatlarge: { label: 'Member At Large', email: 'memberatlarge@shawspousesclub.org' },
