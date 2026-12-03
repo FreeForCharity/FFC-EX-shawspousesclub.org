@@ -103,7 +103,7 @@ const Header: React.FC = () => {
                       <Link
                         href={item.path}
                         onClick={handleLinkClick}
-                        aria-current={isActive(item) ? 'page' : undefined}
+                        aria-current={pathname === item.path ? 'page' : undefined}
                         className={`flex items-center gap-1 whitespace-nowrap px-2 py-2 text-[12px] transition-colors duration-200 ${
                           isActive(item) ? 'text-[#234F93]' : 'text-gray-600 hover:text-gray-500'
                         }`}
