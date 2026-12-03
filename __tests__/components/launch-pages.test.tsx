@@ -6,7 +6,6 @@ import Page2 from '@/app/giving-back/page'
 import Page3 from '@/app/giving-back/auction/page'
 import Page4 from '@/app/giving-back/charitable-requests/page'
 import Page5 from '@/app/giving-back/fundraisers/page'
-import Page6 from '@/app/giving-back/golf-tournament/page'
 import Page7 from '@/app/giving-back/scholarships/page'
 import Page8 from '@/app/giving-back/shower-shaw/page'
 import Page9 from '@/app/governance/page'
@@ -21,7 +20,6 @@ it.each([
   ['/giving-back/auction', Page3, /Charity Auction/],
   ['/giving-back/charitable-requests', Page4, /Charitable Donation Requests/],
   ['/giving-back/fundraisers', Page5, /Fundraisers/],
-  ['/giving-back/golf-tournament', Page6, /Golf Tournament/],
   ['/giving-back/scholarships', Page7, /Scholarships/],
   ['/giving-back/shower-shaw', Page8, /Shower Shaw/],
   ['/governance', Page9, /Governance/],

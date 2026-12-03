@@ -17,12 +17,7 @@ export type BoardGroup = {
 
 export const boardTerm = '2026–2027'
 
-export const boardOpenings = [
-  'Parliamentarian',
-  'Social Media Manager',
-  'Ways and Means',
-  'Golf Tournament Chair',
-]
+export const boardOpenings = ['Parliamentarian', 'Social Media Manager', 'Ways and Means']
 
 export const boardGroups: readonly BoardGroup[] = [
   {
@@ -169,7 +164,7 @@ export const boardGroups: readonly BoardGroup[] = [
         name: 'April Johns',
         documentPath: '/board-positions/auction-position-description.pdf',
         overview:
-          'Leads planning for the annual Charity Auction, including event logistics, volunteers, promotion, sponsors, and donated items.',
+          'Leads planning for the club’s annual charity event, often a Charity Auction, including event logistics, volunteers, promotion, sponsors, and donated items.',
       },
       {
         role: 'Cookie Drive Chair',
@@ -178,13 +173,6 @@ export const boardGroups: readonly BoardGroup[] = [
         documentPath: '/board-positions/cookie-drive-chair-position-description.pdf',
         overview:
           'Organizes the annual Cookie Drive with the board and community, coordinating collections, volunteers, packaging, and distribution.',
-      },
-      {
-        role: 'Golf Tournament Chair',
-        name: 'Open',
-        documentPath: '/board-positions/golf-tournament-chair-position-description.pdf',
-        overview:
-          'Leads planning for the annual Golf Tournament, including event logistics, volunteers, promotion, sponsors, and donated prizes.',
       },
       {
         role: 'Scholarships',
