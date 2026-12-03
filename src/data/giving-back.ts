@@ -2,7 +2,8 @@ export const givingBackPages = [
   {
     title: 'Fundraisers',
     href: '/giving-back/fundraisers',
-    description: 'The Charity Auction and Golf Tournament help raise funds for club programs.',
+    description:
+      'Learn about the annual charity event, often a Charity Auction, and other ways to support club programs.',
   },
   {
     title: 'Scholarships',

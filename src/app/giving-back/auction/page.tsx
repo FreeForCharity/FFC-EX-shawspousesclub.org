@@ -48,14 +48,14 @@ export default function AuctionPage() {
             Charity Auction
           </h1>
           <p className="max-w-3xl text-lg leading-8 text-[#26394D]">
-            Come together to give back. The Shaw Spouses’ Club’s annual Charity Auction helps
-            support scholarships and charitable giving in our community.
+            The club’s annual charity event is often a Charity Auction. Come together to support
+            scholarships and charitable giving in our community.
           </p>
           <div className="my-8 rounded-2xl bg-[#F4F7FF] p-6">
             <p className="mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#376BCD]">
               Save the date · Jungle Safari
             </p>
-            <h2 className="mb-4 text-2xl font-semibold text-[#234F93]">Annual Charity Auction</h2>
+            <h2 className="mb-4 text-2xl font-semibold text-[#234F93]">Charity Auction</h2>
             <dl className="mb-5 grid gap-4 text-[#26394D] sm:grid-cols-2 lg:grid-cols-4">
               <div>
                 <dt className="font-semibold">When</dt>
@@ -136,7 +136,7 @@ export default function AuctionPage() {
           >
             <Image
               src={assetPath('/Images/auction/auction-save-the-date_orig.webp')}
-              alt="Annual Charity Auction: Jungle Safari, February 20, 2027, doors open at 5 PM at The Magnolia Club. Silent and live auctions support grants and scholarships."
+              alt="Charity Auction: Jungle Safari, February 20, 2027, doors open at 5 PM at The Magnolia Club. Silent and live auctions support grants and scholarships."
               width={1080}
               height={1350}
               sizes="(max-width: 768px) 90vw, 640px"

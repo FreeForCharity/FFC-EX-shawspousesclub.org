@@ -20,11 +20,13 @@ interface MenuItem {
 
 const GIVING_BACK_MENU_ITEMS: MenuItem[] = [
   { label: 'Fundraisers', path: '/giving-back/fundraisers' },
-  { label: 'Charity Auction', path: '/giving-back/auction' },
-  { label: 'Golf Tournament', path: '/giving-back/golf-tournament' },
   { label: 'Scholarships', path: '/giving-back/scholarships' },
   { label: 'Charitable Requests', path: '/giving-back/charitable-requests' },
   { label: 'Shower Shaw', path: '/giving-back/shower-shaw' },
+]
+
+const ANNUAL_CHARITY_EVENT_MENU_ITEMS: MenuItem[] = [
+  { label: 'Charity Auction', path: '/giving-back/auction' },
 ]
 
 const ALL_MENU_ITEMS: MenuItem[] = [
@@ -33,6 +35,11 @@ const ALL_MENU_ITEMS: MenuItem[] = [
   { label: 'SSC Merch', path: '/ssc-merch' },
   { label: 'Socials', path: '/socials' },
   { label: 'Special Activities', path: '/special-activities' },
+  {
+    label: 'Annual Charity Events',
+    path: '/giving-back/fundraisers',
+    children: ANNUAL_CHARITY_EVENT_MENU_ITEMS,
+  },
   { label: 'Giving Back', path: '/giving-back', children: GIVING_BACK_MENU_ITEMS },
   {
     label: 'Governance',
@@ -96,7 +103,7 @@ const Header: React.FC = () => {
                       <Link
                         href={item.path}
                         onClick={handleLinkClick}
-                        aria-current={isActive(item) ? 'page' : undefined}
+                        aria-current={pathname === item.path ? 'page' : undefined}
                         className={`flex items-center gap-1 whitespace-nowrap px-2 py-2 text-[12px] transition-colors duration-200 ${
                           isActive(item) ? 'text-[#234F93]' : 'text-gray-600 hover:text-gray-500'
                         }`}
@@ -110,23 +117,31 @@ const Header: React.FC = () => {
                             <div role="group" aria-label="Governance pages">
                               <GovernanceCards onNavigate={handleLinkClick} />
                             </div>
-                          ) : (
+                          ) : item.path === '/giving-back' ? (
                             <div role="group" aria-label="Giving Back pages">
                               <GivingBackCards />
-                              <Link
-                                href="/giving-back/auction"
-                                onClick={handleLinkClick}
-                                className="mt-4 inline-block font-semibold text-[#234F93] underline"
-                              >
-                                Explore the Charity Auction
-                              </Link>
-                              <Link
-                                href="/giving-back/golf-tournament"
-                                onClick={handleLinkClick}
-                                className="ml-6 mt-4 inline-block font-semibold text-[#234F93] underline"
-                              >
-                                Explore the Golf Tournament
-                              </Link>
+                            </div>
+                          ) : (
+                            <div
+                              role="group"
+                              aria-label="Annual Charity Events pages"
+                              className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4"
+                            >
+                              {item.children.map((child) => (
+                                <Link
+                                  key={child.path}
+                                  href={child.path}
+                                  onClick={handleLinkClick}
+                                  className="flex min-h-28 flex-col justify-between rounded-xl border border-[#D9E5FA] bg-white p-5 transition-shadow hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4F83E5]"
+                                >
+                                  <h3 className="text-lg font-bold text-[#234F93]">
+                                    {child.label}
+                                  </h3>
+                                  <span className="mt-4 font-semibold text-[#234F93] underline decoration-[#4F83E5] underline-offset-4">
+                                    Explore {child.label}
+                                  </span>
+                                </Link>
+                              ))}
                             </div>
                           )}
                         </div>

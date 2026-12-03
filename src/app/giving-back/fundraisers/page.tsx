@@ -18,12 +18,6 @@ export default function FundraisersPage() {
         >
           Explore the Charity Auction
         </Link>
-        <Link
-          href="/giving-back/golf-tournament"
-          className="mt-6 inline-flex rounded-full bg-[#2F5FB8] px-6 py-3 font-semibold text-white hover:bg-[#376BCD]"
-        >
-          Explore the Golf Tournament
-        </Link>
       </div>
     </ClubProgramPage>
   )
