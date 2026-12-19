@@ -63,9 +63,9 @@ export const programs: readonly Program[] = [
   {
     title: 'Fundraisers',
     paragraphs: [
-      'The club hosts fundraisers, including the Annual Charity Auction and Golf Tournament. Proceeds support scholarships and donations to local and national organizations.',
+      'The club hosts an annual charity event, often a Charity Auction. Proceeds support scholarships and donations to local and national organizations.',
     ],
-    points: ['Annual Charity Auction', 'Golf Tournament'],
+    points: ['Annual charity event'],
   },
   {
     title: 'Charitable Donation Requests',

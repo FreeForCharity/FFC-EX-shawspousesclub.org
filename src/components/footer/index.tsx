@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import { MANAGE_THIS_SITE_TEXT, manageThisSiteHref } from '@/lib/manage-this-site'
 import Link from 'next/link'
 import Image from 'next/image'
 import { FiMail, FiPhone, FiMapPin, FiArrowRight, FiLink2 } from 'react-icons/fi'
@@ -36,6 +37,7 @@ const socialIconByLabel: Record<string, IconType> = {
 const Footer: React.FC = () => {
   const phone = publishedPhone()
   const currentYear = React.useMemo(() => new Date().getFullYear(), [])
+  const manageHref = manageThisSiteHref()
   const socialLinks = siteConfig.social.filter((s) => s.href.trim())
   const ein = siteConfig.ein.trim()
   const guidestarProfileUrl = siteConfig.guidestar.profileUrl.trim()
@@ -376,6 +378,21 @@ const Footer: React.FC = () => {
           >
             {siteConfig.supportedBy.name}
           </Link>
+          {manageHref && (
+            <>
+              {' | '}
+              {/* FFC footer standard: "Manage this site" goes to this site's own
+                  repository README, which explains how the charity's team edits
+                  the site. Keep it when customizing. */}
+              <a
+                href={manageHref}
+                rel="noopener"
+                className="underline text-[#9CBFFF] hover:text-white transition-colors"
+              >
+                {MANAGE_THIS_SITE_TEXT}
+              </a>
+            </>
+          )}
           {siteConfig.parentOrg && (
             <>
               {' | A project of '}

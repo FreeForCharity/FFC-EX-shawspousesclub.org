@@ -60,18 +60,7 @@ const index = () => {
           {program.points && program.points.length > 0 && (
             <ul className="list-disc list-inside">
               {program.points.map((point) => (
-                <li
-                  key={point}
-                  id={
-                    program.title === 'Fundraisers'
-                      ? point === 'Annual Charity Auction'
-                        ? 'auction'
-                        : 'golf-tournament'
-                      : undefined
-                  }
-                >
-                  {point}
-                </li>
+                <li key={point}>{point}</li>
               ))}
             </ul>
           )}

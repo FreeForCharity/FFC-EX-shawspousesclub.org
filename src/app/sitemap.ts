@@ -32,7 +32,6 @@ export const routes: readonly SitemapEntry[] = [
   { path: '/giving-back', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/giving-back/fundraisers', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/giving-back/auction', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/giving-back/golf-tournament', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/giving-back/scholarships', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/giving-back/charitable-requests', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/giving-back/shower-shaw', changeFrequency: 'monthly', priority: 0.7 },

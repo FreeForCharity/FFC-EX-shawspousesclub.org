@@ -6,7 +6,16 @@ import { assetPath } from '@/lib/assetPath'
 import PhotoReels from '@/components/site-pages/SocialPhotoReels'
 import auctionGalleries from '@/data/auction-galleries.json'
 import auctionSponsors from '@/data/auction-sponsors.json'
+import auctionDonors from '@/data/auction-donors.json'
 import AuctionSponsorshipForm from '@/components/site-pages/AuctionSponsorshipForm'
+
+const ticketUrl = 'https://www.zeffy.com/en-US/ticketing/shaw-spouses-club-charity-auction'
+const ticketEmbedUrl = 'https://www.zeffy.com/embed/ticketing/shaw-spouses-club-charity-auction'
+const ticketOptions = [
+  { label: 'Single ticket', price: '$55' },
+  { label: 'Two tickets', price: '$100' },
+  { label: 'Table of eight', price: '$400' },
+]
 
 export const metadata = pageMetadata({
   title: 'Charity Auction',
@@ -39,15 +48,15 @@ export default function AuctionPage() {
             Charity Auction
           </h1>
           <p className="max-w-3xl text-lg leading-8 text-[#26394D]">
-            Come together to give back. The Shaw Spouses’ Club’s annual Charity Auction helps
-            support scholarships and charitable giving in our community.
+            The club’s annual charity event is often a Charity Auction. Come together to support
+            scholarships and charitable giving in our community.
           </p>
           <div className="my-8 rounded-2xl bg-[#F4F7FF] p-6">
             <p className="mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#376BCD]">
               Save the date · Jungle Safari
             </p>
-            <h2 className="mb-4 text-2xl font-semibold text-[#234F93]">Annual Charity Auction</h2>
-            <dl className="mb-5 grid gap-4 text-[#26394D] sm:grid-cols-3">
+            <h2 className="mb-4 text-2xl font-semibold text-[#234F93]">Charity Auction</h2>
+            <dl className="mb-5 grid gap-4 text-[#26394D] sm:grid-cols-2 lg:grid-cols-4">
               <div>
                 <dt className="font-semibold">When</dt>
                 <dd>
@@ -55,8 +64,12 @@ export default function AuctionPage() {
                 </dd>
               </div>
               <div>
-                <dt className="font-semibold">Doors open</dt>
-                <dd>5 PM</dd>
+                <dt className="font-semibold">Check-in begins</dt>
+                <dd>4:30 PM</dd>
+              </div>
+              <div>
+                <dt className="font-semibold">Bidding starts</dt>
+                <dd>5:00 PM</dd>
               </div>
               <div>
                 <dt className="font-semibold">Where</dt>
@@ -69,7 +82,51 @@ export default function AuctionPage() {
               military families and the Shaw community.
             </p>
           </div>
-          <p className="mb-6 text-[#26394D]">Ticket information will be posted when available.</p>
+          <section
+            id="auction-tickets"
+            aria-labelledby="auction-tickets-heading"
+            className="mb-8 scroll-mt-24 rounded-2xl border border-[#D9E5FA] bg-[#F4F7FF] p-6 sm:p-8"
+          >
+            <h2 id="auction-tickets-heading" className="mb-3 text-2xl font-semibold text-[#234F93]">
+              Auction tickets are on sale now
+            </h2>
+            <p className="mb-5 leading-7 text-[#26394D]">
+              Tickets include a buffet dinner, a nonalcoholic drink station, an event program, and a
+              bidding paddle.
+            </p>
+            <dl className="grid gap-3 text-[#26394D] sm:grid-cols-3">
+              {ticketOptions.map(({ label, price }) => (
+                <div key={label} className="rounded-xl border border-[#D9E5FA] bg-white p-4">
+                  <dt className="font-semibold">{label}</dt>
+                  <dd className="mt-1 text-xl font-bold text-[#234F93]">{price}</dd>
+                </div>
+              ))}
+            </dl>
+            <div className="my-6">
+              <a
+                href={ticketUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center rounded-full bg-[#2F5FB8] px-6 py-3 font-semibold text-white hover:bg-[#376BCD]"
+              >
+                Buy tickets on Zeffy (opens in a new tab)
+              </a>
+            </div>
+            <p className="mb-3 leading-7 text-[#26394D]">
+              If you prefer, you can purchase your tickets right here using the secure Zeffy
+              checkout below.
+            </p>
+            <iframe
+              title="Shaw Spouses’ Club Charity Auction ticket checkout powered by Zeffy"
+              src={ticketEmbedUrl}
+              className="h-[640px] w-full rounded-xl border border-[#D9E5FA] bg-white"
+              loading="lazy"
+              allow="payment"
+            />
+          </section>
+          <p className="mb-3 text-center text-sm font-semibold text-[#26394D]">
+            Check-in begins at 4:30 PM. Bidding starts at 5:00 PM.
+          </p>
           <a
             href={assetPath('/Images/auction/auction-save-the-date_orig.webp')}
             target="_blank"
@@ -79,7 +136,7 @@ export default function AuctionPage() {
           >
             <Image
               src={assetPath('/Images/auction/auction-save-the-date_orig.webp')}
-              alt="Annual Charity Auction: Jungle Safari, February 20, 2027, doors open at 5 PM at The Magnolia Club. Silent and live auctions support grants and scholarships."
+              alt="Charity Auction: Jungle Safari, February 20, 2027, doors open at 5 PM at The Magnolia Club. Silent and live auctions support grants and scholarships."
               width={1080}
               height={1350}
               sizes="(max-width: 768px) 90vw, 640px"
@@ -91,7 +148,7 @@ export default function AuctionPage() {
             {[
               {
                 title: 'Join us',
-                text: 'Interested in attending? Contact us for information about the next auction.',
+                text: 'Get your tickets through Zeffy and join us for the Jungle Safari auction.',
               },
               {
                 title: 'Contribute an item',
@@ -163,7 +220,7 @@ export default function AuctionPage() {
               id="auction-sponsors-heading"
               className="mb-3 text-center text-3xl font-semibold text-[#234F93]"
             >
-              Thank you to our 2026 auction sponsors &amp; donors
+              Thank You to Our 2026 Auction Sponsors
             </h2>
             <p className="mb-6 text-center leading-7 text-[#26394D]">
               We are grateful to the businesses and individuals whose generosity supports our
@@ -236,6 +293,39 @@ export default function AuctionPage() {
               ))}
             </div>
           </section>
+          <section
+            id="auction-donors"
+            aria-labelledby="auction-donors-heading"
+            className="mt-12 rounded-2xl border border-[#D9E5FA] bg-[#F4F7FF] p-6 sm:p-8"
+          >
+            <h2
+              id="auction-donors-heading"
+              className="mb-3 text-center text-3xl font-semibold text-[#234F93]"
+            >
+              Thank You to Our Auction Donors
+            </h2>
+            <p className="mx-auto mb-6 max-w-2xl text-center leading-7 text-[#26394D]">
+              Your generosity helps make our Charity Auction possible and supports scholarships and
+              charitable giving in our community. Thank you for being part of the impact.
+            </p>
+            <p className="mb-4 text-center text-sm text-[#26394D]">
+              Select a donor to visit their website or social page. Links open in a new tab.
+            </p>
+            <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {auctionDonors.map((donor) => (
+                <li key={donor.url} className="flex">
+                  <a
+                    href={donor.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex min-h-14 w-full items-center justify-center rounded-xl border border-[#D9E5FA] bg-white px-4 py-4 text-center font-semibold text-[#234F93] underline decoration-[#B8C9E5] underline-offset-4 transition-colors hover:border-[#4F83E5] hover:bg-[#EAF0FF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#234F93]"
+                  >
+                    {donor.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
           <div className="mt-10 grid items-start gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] [&>section]:mt-0">
             <AuctionSponsorshipForm />
             <section
@@ -278,6 +368,54 @@ export default function AuctionPage() {
             </section>
           </div>
 
+          <section
+            aria-labelledby="scholarship-challenge-heading"
+            className="mt-12 rounded-2xl border border-[#D9E5FA] bg-[#F4F7FF] p-6 sm:p-8"
+          >
+            <p className="mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#376BCD]">
+              Investing in local students
+            </p>
+            <h2
+              id="scholarship-challenge-heading"
+              className="mb-4 text-2xl font-semibold text-[#234F93]"
+            >
+              Sumter Board of REALTORS® Scholarship Challenge
+            </h2>
+            <p className="mb-4 leading-7 text-[#26394D]">
+              Local real estate brokerages are invited to accept the challenge with a contribution
+              of $500 or more. Each gift helps fund scholarships for students in our community,
+              including military families. Participating brokerages will be recognized on our
+              website and social media as Scholarship Challenge Donors.
+            </p>
+            <p className="mb-5 leading-7 text-[#26394D]">
+              Donate securely through Zeffy, or scan the QR code to open the campaign.
+            </p>
+            <div className="flex flex-col items-center gap-4 sm:flex-row">
+              <a
+                href="https://www.zeffy.com/en-US/donation-form/sumter-board-of-realtors-scholarship-challenge"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#2F5FB8] px-6 py-3 text-center font-semibold text-white hover:bg-[#376BCD] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#234F93]"
+              >
+                Donate to the Scholarship Challenge
+              </a>
+              <a
+                href="https://www.zeffy.com/en-US/donation-form/sumter-board-of-realtors-scholarship-challenge"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the Sumter Board of REALTORS® Scholarship Challenge campaign through Zeffy"
+                className="block w-fit rounded-lg bg-white p-2"
+              >
+                <Image
+                  src={assetPath('/Images/scholarship/sumter-board-realtors-challenge-qr.png')}
+                  alt="QR code to donate to the Sumter Board of REALTORS® Scholarship Challenge through Zeffy"
+                  width={202}
+                  height={202}
+                  className="h-auto w-40"
+                />
+              </a>
+            </div>
+          </section>
           <PhotoReels
             collections={auctionGalleries}
             title="Memories from past auctions"
