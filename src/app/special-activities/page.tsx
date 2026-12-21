@@ -2,7 +2,7 @@ import Image from 'next/image'
 import { assetPath } from '@/lib/assetPath'
 import { pageMetadata } from '@/lib/page-metadata'
 import ClubProgramPage from '@/components/site-pages/ClubProgramPage'
-import InquiryForm from '@/components/site-pages/AuctionSponsorshipForm'
+import InquiryEmail from '@/components/site-pages/InquiryEmail'
 import ActivitiesCalendar from '@/components/site-pages/ActivitiesCalendar'
 
 export const metadata = pageMetadata({
@@ -53,7 +53,7 @@ export default function SpecialActivitiesPage() {
         </section>
         <ActivitiesCalendar />
       </div>
-      <InquiryForm clubs />
+      <InquiryEmail clubs />
     </ClubProgramPage>
   )
 }
