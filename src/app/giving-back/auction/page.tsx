@@ -340,7 +340,8 @@ export default function AuctionPage() {
               </h3>
               <p className="mb-4 leading-7 text-[#26394D]">
                 To make your auction sponsorship contribution, use the Zeffy link below or scan the
-                QR code. For sponsorship questions or details, use the form alongside this panel.
+                QR code. For sponsorship questions or details, email our Auction Chair using the
+                link alongside this panel.
               </p>
               <a
                 href="https://www.zeffy.com/en-US/ticketing/ssc-auction-donations"
