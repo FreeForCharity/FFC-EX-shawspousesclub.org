@@ -192,22 +192,13 @@ export default function PrivacyPolicy() {
           </ul>
 
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
-            <strong>3.5. Formspree - Contact, Sub-Club, and Auction Sponsorship Inquiries</strong>
+            <strong>3.5. Contact, Sub-Club, and Auction Sponsorship Inquiries</strong>
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Board-interest inquiries go through our Contact Us form. Our contact, sub-club, and
-            auction sponsorship forms send your first name, last name, email address, and comment to
-            Formspree for processing and delivery to the club. Auction sponsorship inquiries go to
-            the treasurer. We use this information to respond to your inquiry. Please review{' '}
-            <a
-              href="https://formspree.io/legal/privacy-policy"
-              className="text-[#234F93] underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Formspree’s Privacy Policy
-            </a>
-            .
+            Our Contact Us, sub-club, and auction sponsorship links open your own email app,
+            addressed to the matching club mailbox. Your message goes straight from your email
+            provider to the club, and we use it only to respond to your inquiry. No form service
+            processes these messages.
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
             <strong>3.6. Zeffy - Donations and SSC Merch</strong>

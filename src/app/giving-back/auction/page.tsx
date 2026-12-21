@@ -7,7 +7,7 @@ import PhotoReels from '@/components/site-pages/SocialPhotoReels'
 import auctionGalleries from '@/data/auction-galleries.json'
 import auctionSponsors from '@/data/auction-sponsors.json'
 import auctionDonors from '@/data/auction-donors.json'
-import AuctionSponsorshipForm from '@/components/site-pages/AuctionSponsorshipForm'
+import InquiryEmail from '@/components/site-pages/InquiryEmail'
 
 const ticketUrl = 'https://www.zeffy.com/en-US/ticketing/shaw-spouses-club-charity-auction'
 const ticketEmbedUrl = 'https://www.zeffy.com/embed/ticketing/shaw-spouses-club-charity-auction'
@@ -327,7 +327,7 @@ export default function AuctionPage() {
             </ul>
           </section>
           <div className="mt-10 grid items-start gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] [&>section]:mt-0">
-            <AuctionSponsorshipForm />
+            <InquiryEmail />
             <section
               aria-labelledby="auction-contribution-heading"
               className="mt-8 rounded-2xl border border-[#D9E5FA] bg-[#F4F7FF] p-6 text-center sm:p-8"
@@ -340,7 +340,8 @@ export default function AuctionPage() {
               </h3>
               <p className="mb-4 leading-7 text-[#26394D]">
                 To make your auction sponsorship contribution, use the Zeffy link below or scan the
-                QR code. For sponsorship questions or details, use the form alongside this panel.
+                QR code. For sponsorship questions or details, email our Auction Chair using the
+                link alongside this panel.
               </p>
               <a
                 href="https://www.zeffy.com/en-US/ticketing/ssc-auction-donations"

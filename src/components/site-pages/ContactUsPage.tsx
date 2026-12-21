@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { clubContacts } from '@/data/contacts'
 import { siteConfig } from '@/lib/site.config'
-import InquiryForm from '@/components/site-pages/AuctionSponsorshipForm'
+import InquiryEmail from '@/components/site-pages/InquiryEmail'
 
 export default function ContactUsPage() {
   return (
@@ -19,7 +19,7 @@ export default function ContactUsPage() {
         </p>
 
         <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-          <InquiryForm general />
+          <InquiryEmail general />
           <div className="min-w-0 rounded-2xl border border-[#D9E5FA] p-5 sm:p-8">
             <h2 className="mb-2 text-xl font-semibold text-[#234F93]">Email</h2>
             <p className="mb-8 text-[#26394D]">
