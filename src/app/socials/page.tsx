@@ -14,30 +14,30 @@ export default function SocialsPage() {
   return (
     <ClubProgramPage title="Monthly Socials">
       <section
-        aria-labelledby="december-social-heading"
+        aria-labelledby="january-social-heading"
         className="mt-10 rounded-2xl border border-[#D9E5FA] bg-[#F4F7FF] p-5 sm:p-8"
       >
         <p className="mb-2 text-sm font-semibold uppercase tracking-[0.14em] text-[#2F5FB8]">
-          December social · RSVP by December 7
+          January social · RSVP by January 11
         </p>
-        <h2 id="december-social-heading" className="mb-3 text-2xl font-semibold text-[#234F93]">
-          Margaritas and Must-Haves
+        <h2 id="january-social-heading" className="mb-3 text-2xl font-semibold text-[#234F93]">
+          Pajamas and Prosecco Vision Board Party
         </h2>
         <p className="mb-5 font-semibold text-[#26394D]">
-          <time dateTime="2026-12-10T18:00:00-05:00">Thursday, December 10, 2026 at 6 PM</time>
+          <time dateTime="2027-01-14T18:00:00-05:00">Thursday, January 14, 2027 at 6 PM</time>
         </p>
         <div className="mb-6 space-y-3 leading-7 text-[#26394D]">
-          <p>Join us for a holiday favorite things party!</p>
+          <p>Join us for a Pajamas and Prosecco vision board party!</p>
           <p>
-            <strong>Location:</strong> On-base housing, 7615 B Cedar Street, Shaw AFB, SC 29152.
+            <strong>Location:</strong> Under the Cover Bookstore &amp; Wine Bar, 9 S Main Street,
+            Sumter, SC 29150.
           </p>
           <p>
-            Bring five of the same favorite thing and leave with five new amazing things. Mexican
-            food and margaritas will be provided.
+            <strong>Event cost:</strong> $15, including food and supplies.
           </p>
         </div>
         <a
-          href="https://www.zeffy.com/en-US/ticketing/margaritas-and-must-haves"
+          href="https://www.zeffy.com/en-US/ticketing/pajamas-and-prosecco"
           target="_blank"
           rel="noopener noreferrer"
           className="mb-6 inline-flex min-h-11 items-center justify-center rounded-full bg-[#2F5FB8] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#376BCD] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#234F93]"
@@ -45,14 +45,14 @@ export default function SocialsPage() {
           RSVP on Zeffy (opens in a new tab)
         </a>
         <a
-          href={assetPath('/Images/margaritas-must-haves-december-2026.webp')}
-          aria-label="Open the full-size Margaritas and Must-Haves flyer"
+          href={assetPath('/Images/pajamas-and-prosecco-january-2027.webp')}
+          aria-label="Open the full-size Pajamas and Prosecco flyer"
         >
           <Image
-            src={assetPath('/Images/margaritas-must-haves-december-2026.webp')}
-            alt="Margaritas & Must Haves holiday favorite things party flyer, December 10 at 6 PM. RSVP by December 7."
-            width={859}
-            height={606}
+            src={assetPath('/Images/pajamas-and-prosecco-january-2027.webp')}
+            alt="Pajamas and Prosecco Vision Board Party flyer, January 14 at 6 PM at Under the Cover Bookstore & Wine Bar. $15. RSVP by January 11."
+            width={904}
+            height={1271}
             sizes="(max-width: 896px) 90vw, 750px"
             className="h-auto w-full rounded-xl"
           />
