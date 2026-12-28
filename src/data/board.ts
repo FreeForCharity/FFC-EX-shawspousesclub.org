@@ -17,7 +17,7 @@ export type BoardGroup = {
 
 export const boardTerm = '2026–2027'
 
-export const boardOpenings = ['Parliamentarian', 'Social Media Manager', 'Ways and Means']
+export const boardOpenings = ['Parliamentarian', 'Special Activities Coordinator', 'Ways and Means']
 
 export const boardGroups: readonly BoardGroup[] = [
   {
@@ -140,7 +140,7 @@ export const boardGroups: readonly BoardGroup[] = [
       },
       {
         role: 'Social Media Manager',
-        name: 'Open',
+        name: 'Melissa Emmons',
         documentPath: '/board-positions/social-media-manager-position-description.pdf',
         overview:
           'Maintains the club website and social media channels and coordinates timely posts and event promotions with the board.',
@@ -148,7 +148,7 @@ export const boardGroups: readonly BoardGroup[] = [
       {
         role: 'Special Activities Coordinator',
         email: clubContacts.specialactivities.email,
-        name: 'Eboni Montilus',
+        name: 'Open',
         documentPath: '/board-positions/special-activities-coordinator-position-description.pdf',
         overview:
           'Starts and supports member-led interest groups, helps recruit participants, and guides groups toward self-sufficiency.',
