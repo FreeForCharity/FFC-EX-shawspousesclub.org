@@ -140,6 +140,7 @@ export const boardGroups: readonly BoardGroup[] = [
       },
       {
         role: 'Social Media Manager',
+        email: clubContacts.socialmediamanager.email,
         name: 'Melissa Emmons',
         documentPath: '/board-positions/social-media-manager-position-description.pdf',
         overview:
