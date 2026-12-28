@@ -31,10 +31,10 @@ export default function LegalDocumentsPage() {
               path: '/documents/ssc-constitution.pdf',
             },
             {
-              title: 'Bylaws',
+              title: 'Bylaws (2026)',
               description: 'The rules and procedures that guide club operations.',
               tagline: 'This is how we operate',
-              path: '/documents/ssc-bylaws.pdf',
+              path: '/documents/ssc-bylaws-2026.pdf',
             },
           ].map((document) => (
             <section
