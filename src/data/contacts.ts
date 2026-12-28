@@ -15,6 +15,10 @@ export const clubContacts = {
   retireeliaison: { label: 'Retiree Liaison', email: 'retireeliaison@shawspousesclub.org' },
   scholarships: { label: 'Scholarship', email: 'scholarships@shawspousesclub.org' },
   secretary: { label: 'Secretary', email: 'secretary@shawspousesclub.org' },
+  socialmediamanager: {
+    label: 'Social Media Manager',
+    email: 'socialmediamanager@shawspousesclub.org',
+  },
   socialevents: { label: 'Social Events', email: 'socialevents@shawspousesclub.org' },
   specialactivities: {
     label: 'Special Activities Coordinator',
